@@ -1,0 +1,19 @@
+{
+  "android": {
+    "version": "0.18",
+    "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
+    "notes_ar": ["ما أضيف حديثاً بقى فيه آخر 12 فيلم ومسلسل", "صور المزوّد بقت أوضح", "المباريات بتتبدّل على الشاشة الكبيرة", "إصلاح التنقل في الإعدادات"],
+    "notes_en": ["Recently added now shows the latest 12 titles", "Clearer provider images", "Matches rotate on the big screen", "Settings navigation fix"],
+    "force": false
+  },
+  "samsung": {
+    "version": "0.18",
+    "notes_ar": [],
+    "notes_en": []
+  },
+  "message": {
+    "id": "",
+    "ar": "",
+    "en": ""
+  }
+}
