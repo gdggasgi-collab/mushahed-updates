@@ -1,13 +1,13 @@
 {
   "android": {
-    "version": "0.18",
+    "version": "0.19",
     "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
-    "notes_ar": ["ما أضيف حديثاً بقى فيه آخر 12 فيلم ومسلسل", "صور المزوّد بقت أوضح", "المباريات بتتبدّل على الشاشة الكبيرة", "إصلاح التنقل في الإعدادات"],
-    "notes_en": ["Recently added now shows the latest 12 titles", "Clearer provider images", "Matches rotate on the big screen", "Settings navigation fix"],
+    "notes_ar": ["ثيم جديد «كثبان» بخلفية متحركة وقوايم زجاج", "بوسترات ولوجوهات أدق، وبتتحمّل في الخلفية", "المعاينة في المباشر على قد البث، والضغط عليها يفتح القناة", "إدارة البروفايلات وأقسام جديدة للإذاعات", "إصلاحات في المشغّل وكمّل المشاهدة والإشعارات"],
+    "notes_en": ["New «Dunes» theme with an animated background and glass menus", "More accurate posters and logos, loaded in the background", "Live preview fits the stream, tap it to open the channel", "Profile management and new radio sections", "Fixes in the player, continue watching and notifications"],
     "force": false
   },
   "samsung": {
-    "version": "0.18",
+    "version": "0.19",
     "notes_ar": [],
     "notes_en": []
   },
