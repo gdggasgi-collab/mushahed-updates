@@ -1,9 +1,21 @@
 {
   "android": {
-    "version": "0.19",
+    "version": "0.20",
     "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
-    "notes_ar": ["ثيم جديد «كثبان» بخلفية متحركة وقوايم زجاج", "بوسترات ولوجوهات أدق، وبتتحمّل في الخلفية", "المعاينة في المباشر على قد البث، والضغط عليها يفتح القناة", "إدارة البروفايلات وأقسام جديدة للإذاعات", "إصلاحات في المشغّل وكمّل المشاهدة والإشعارات"],
-    "notes_en": ["New «Dunes» theme with an animated background and glass menus", "More accurate posters and logos, loaded in the background", "Live preview fits the stream, tap it to open the channel", "Profile management and new radio sections", "Fixes in the player, continue watching and notifications"],
+    "notes_ar": [
+      "الإعدادات بقت نافذة فوق الشاشة، والرجوع يقفلها ويرجعك مكان ما كنت",
+      "التنقل بالريموت أهدى: القسم مش بيتفتح غير بـ OK",
+      "المباشر شغال على أجهزة Google TV",
+      "بروفايل الأطفال: إنت اللي بتختار الأقسام",
+      "الحلقة التالية بتشتغل لوحدها، والإشعار بيتفتح بالريموت على طول"
+    ],
+    "notes_en": [
+      "Settings now open in a window over the screen; Back closes it",
+      "Calmer remote navigation: sections open with OK only",
+      "Live TV works on Google TV devices",
+      "Kids profile: you choose the categories",
+      "Next episode plays automatically, and notifications open straight from the remote"
+    ],
     "force": false
   },
   "samsung": {
