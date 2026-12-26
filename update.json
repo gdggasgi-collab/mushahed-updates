@@ -1,20 +1,22 @@
 {
   "android": {
-    "version": "0.20",
+    "version": "0.21",
     "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
     "notes_ar": [
-      "الإعدادات بقت نافذة فوق الشاشة، والرجوع يقفلها ويرجعك مكان ما كنت",
-      "التنقل بالريموت أهدى: القسم مش بيتفتح غير بـ OK",
-      "المباشر شغال على أجهزة Google TV",
-      "بروفايل الأطفال: إنت اللي بتختار الأقسام",
-      "الحلقة التالية بتشتغل لوحدها، والإشعار بيتفتح بالريموت على طول"
+      "قايمة جانبية بدل الشريط اللي فوق: سهم ناحيتها من أول الصف أو رجوع",
+      "لوجو مُشاهد فوق، والبروفايل ومركز التحكم على الجنب التاني",
+      "مركز التحكم: الصلاة والمباريات واللي شغّال بموجات، والإعدادات",
+      "شاشة تحديث جديدة",
+      "ترتيب جديد لأقسام الرئيسية، وقسم للمباريات",
+      "خط جديد للعناوين، وأيقونة جديدة لـ Google TV"
     ],
     "notes_en": [
-      "Settings now open in a window over the screen; Back closes it",
-      "Calmer remote navigation: sections open with OK only",
-      "Live TV works on Google TV devices",
-      "Kids profile: you choose the categories",
-      "Next episode plays automatically, and notifications open straight from the remote"
+      "Side menu instead of the top bar: press toward it from the first item, or Back",
+      "Mushahed logo on top, profile and control center on the other side",
+      "Control center: prayer, matches, now playing with waves, settings",
+      "New update screen",
+      "New home section order with a Matches section",
+      "New title font and a new Google TV banner"
     ],
     "force": false
   },
