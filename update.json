@@ -1,22 +1,30 @@
 {
   "android": {
-    "version": "0.21",
+    "version": "0.22",
     "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
     "notes_ar": [
-      "قايمة جانبية بدل الشريط اللي فوق: سهم ناحيتها من أول الصف أو رجوع",
-      "لوجو مُشاهد فوق، والبروفايل ومركز التحكم على الجنب التاني",
-      "مركز التحكم: الصلاة والمباريات واللي شغّال بموجات، والإعدادات",
-      "شاشة تحديث جديدة",
-      "ترتيب جديد لأقسام الرئيسية، وقسم للمباريات",
-      "خط جديد للعناوين، وأيقونة جديدة لـ Google TV"
+      "القايمة الجانبية بقت شريط أيقونات ظاهر على طول، والمحتوى بيبدأ بعده",
+      "الرئيسية: فوق وتحت بيقلّبوا الأقسام",
+      "ضغطة طويلة على أي عمل: تشغيل أو كمّل، المفضلة، المتابعة",
+      "موجات مركز التحكم لحد مكان التشغيل بس",
+      "نافذة الإعدادات أصغر وغامقة شفافة",
+      "صفحة العمل الجديدة: الصورة لوحدها ثانيتين، خلفية بتتغير، فيديوهات، والأزرار في صف واحد",
+      "صفحة الممثل: أعمالك المتاحة الأول",
+      "كل عمل في كارت واحد، وزرار النسخ يختار الجودة",
+      "قفل العمل برقم سري (بيطلب تعمل رقم أول مرة)",
+      "صفوف المنصات وأفضل 10، وبوسترات طولية للأعمال"
     ],
     "notes_en": [
-      "Side menu instead of the top bar: press toward it from the first item, or Back",
-      "Mushahed logo on top, profile and control center on the other side",
-      "Control center: prayer, matches, now playing with waves, settings",
-      "New update screen",
-      "New home section order with a Matches section",
-      "New title font and a new Google TV banner"
+      "The side menu is now an always-visible icon rail, content starts after it",
+      "Home: up and down switch sections",
+      "Long press any title: play or continue, favourite, follow",
+      "Control center waves only up to the playback position",
+      "Smaller, dark translucent settings window",
+      "New title page: 2-second intro image, rotating backdrops, videos, actions in one row",
+      "Actor page: titles in your subscription first",
+      "One card per title, with a Versions button to pick quality",
+      "Lock a title with a PIN (asks you to create one the first time)",
+      "Platforms and Top 10 rows, vertical posters for titles"
     ],
     "force": false
   },
