@@ -1,37 +1,38 @@
 {
-  "android": {
-    "version": "0.24",
-    "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
-    "notes_ar": [
-      "صفحة الأفلام والمسلسلات الجديدة: رفوف زي فئات المزود، وفلاتر النوع والسن والمنصة",
-      "صفحة المباريات الجديدة بالإحصائيات وQR لـ FotMob، والدوريات على الكرة الأرضية",
-      "صفحة العمل: الصورة من غير ظل، صورة 3 ثواني وفيديو 10 ثواني، والأجزاء في سطر واحد",
-      "عرض المزيد باللوجو والمخرج بصورته وأجزاء الفيلم",
-      "مركز التحكم نافذة صغيرة تحت أيقونته، والبروفايلات من صورتك",
-      "شاشة التوقف بعد 5 دقايق (من الإعدادات)",
-      "التحديث بيتحمّل في الخلفية ويظهر لما يجهز",
-      "أيقونات جديدة للقايمة، والشريط بلون الثيم، وأرقام أفضل 10 بشكل جديد"
-    ],
-    "notes_en": [
-      "New Movies/Series page: provider shelves plus genre, age and platform filters",
-      "New matches page with stats and a FotMob QR, and leagues on the globe",
-      "Title page: no shadow on the image, 3s images / 10s video, seasons in one row",
-      "More info with logo, director photo and movie parts",
-      "Compact control center under its icon, profiles from your picture",
-      "Screensaver after 5 minutes (in settings)",
-      "Updates download in the background and appear when ready",
-      "New menu icons, theme-colored rail, new Top 10 numbers"
-    ],
-    "force": false
-  },
-  "samsung": {
-    "version": "0.19",
-    "notes_ar": [],
-    "notes_en": []
-  },
-  "message": {
-    "id": "",
-    "ar": "",
-    "en": ""
-  }
+ "android": {
+  "version": "0.25",
+  "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
+  "notes_ar": [
+   "مقدمة جديدة: أيقونة M الذهبية واسم مُشاهد بخط ثمانية",
+   "القائمة الجانبية: لوجو أكبر ومسافات أريح واسم القسم بلون الثيم",
+   "صفحة العمل: الصورة على الشاشة كلها والأجزاء تظهر لما تنزل، صورة 5 ثواني وفيديو 10 من غير أزرار يوتيوب",
+   "الفلاتر بشكل جديد: أيقونات ونوع السن والمنصات بالألوان",
+   "فريقك المفضل: من شاشة الماتش أو من الدوري، ماتشاته الأول وتنبيه قبلها ونتيجتها بعدها",
+   "الدوريات من الإعدادات بتفتح الكرة الأرضية، وإصلاح مكان الدبوس",
+   "مركز التحكم: كروت الصلاة والمباريات زي الرئيسية",
+   "شاشة التوقف: ساعة كبيرة بخط ثمانية والمشغّل لو فيه قرآن أو راديو",
+   "المنطقة الزمنية تلقائي من الإنترنت أو من الجهاز أو يدوي"
+  ],
+  "notes_en": [
+   "New Movies/Series page: provider shelves plus genre, age and platform filters",
+   "New matches page with stats and a FotMob QR, and leagues on the globe",
+   "Title page: no shadow on the image, 3s images / 10s video, seasons in one row",
+   "More info with logo, director photo and movie parts",
+   "Compact control center under its icon, profiles from your picture",
+   "Screensaver after 5 minutes (in settings)",
+   "Updates download in the background and appear when ready",
+   "New menu icons, theme-colored rail, new Top 10 numbers"
+  ],
+  "force": false
+ },
+ "samsung": {
+  "version": "0.25",
+  "notes_ar": [],
+  "notes_en": []
+ },
+ "message": {
+  "id": "",
+  "ar": "",
+  "en": ""
+ }
 }
