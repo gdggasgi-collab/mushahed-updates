@@ -1,30 +1,26 @@
 {
   "android": {
-    "version": "0.22",
+    "version": "0.23",
     "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
     "notes_ar": [
-      "القايمة الجانبية بقت شريط أيقونات ظاهر على طول، والمحتوى بيبدأ بعده",
-      "الرئيسية: فوق وتحت بيقلّبوا الأقسام",
-      "ضغطة طويلة على أي عمل: تشغيل أو كمّل، المفضلة، المتابعة",
-      "موجات مركز التحكم لحد مكان التشغيل بس",
-      "نافذة الإعدادات أصغر وغامقة شفافة",
-      "صفحة العمل الجديدة: الصورة لوحدها ثانيتين، خلفية بتتغير، فيديوهات، والأزرار في صف واحد",
-      "صفحة الممثل: أعمالك المتاحة الأول",
-      "كل عمل في كارت واحد، وزرار النسخ يختار الجودة",
-      "قفل العمل برقم سري (بيطلب تعمل رقم أول مرة)",
-      "صفوف المنصات وأفضل 10، وبوسترات طولية للأعمال"
+      "صفحة العمل زي الموكاب: الصورة الأول، بعدها اللوجو والبيانات، ولما تنزل الرفوف تظهر",
+      "صفحة لكل منصة: أفلام، مسلسلات، أفضل 10، وتصنيفات",
+      "الجودة بالأرقام الحقيقية، وتغيير الجودة من المشغل من نفس الثانية",
+      "لو نسخة مش شغالة، بيجرّب اللي بعدها لوحده",
+      "الرجوع من أي قسم بيوديك للرئيسية",
+      "حركة جديدة للبوسترات، وأرقام أفضل 10 بشكل جديد",
+      "شعار مُشاهد فوق الشريط، والقايمة بلون الثيم",
+      "شاشة تحديث أصغر، وصفحة الثيمات متظبطة، وQR التشخيص بقى بسيط"
     ],
     "notes_en": [
-      "The side menu is now an always-visible icon rail, content starts after it",
-      "Home: up and down switch sections",
-      "Long press any title: play or continue, favourite, follow",
-      "Control center waves only up to the playback position",
-      "Smaller, dark translucent settings window",
-      "New title page: 2-second intro image, rotating backdrops, videos, actions in one row",
-      "Actor page: titles in your subscription first",
-      "One card per title, with a Versions button to pick quality",
-      "Lock a title with a PIN (asks you to create one the first time)",
-      "Platforms and Top 10 rows, vertical posters for titles"
+      "Title page like the mockup: image first, then logo and info, rows appear as you scroll",
+      "A page for each platform: movies, series, Top 10 and genres",
+      "Real quality numbers, and switch quality in the player from the same second",
+      "If a version fails, the next one plays automatically",
+      "Back from any section takes you home",
+      "New poster motion and new Top 10 numbers",
+      "Mushahed mark on the rail, menu tinted with your theme",
+      "Smaller update screen, fixed themes page, simple diagnostics QR"
     ],
     "force": false
   },
