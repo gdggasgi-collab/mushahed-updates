@@ -1,26 +1,26 @@
 {
   "android": {
-    "version": "0.23",
+    "version": "0.24",
     "url": "https://github.com/gdggasgi-collab/mushahed-updates/releases/latest/download/mushahed.apk",
     "notes_ar": [
-      "صفحة العمل زي الموكاب: الصورة الأول، بعدها اللوجو والبيانات، ولما تنزل الرفوف تظهر",
-      "صفحة لكل منصة: أفلام، مسلسلات، أفضل 10، وتصنيفات",
-      "الجودة بالأرقام الحقيقية، وتغيير الجودة من المشغل من نفس الثانية",
-      "لو نسخة مش شغالة، بيجرّب اللي بعدها لوحده",
-      "الرجوع من أي قسم بيوديك للرئيسية",
-      "حركة جديدة للبوسترات، وأرقام أفضل 10 بشكل جديد",
-      "شعار مُشاهد فوق الشريط، والقايمة بلون الثيم",
-      "شاشة تحديث أصغر، وصفحة الثيمات متظبطة، وQR التشخيص بقى بسيط"
+      "صفحة الأفلام والمسلسلات الجديدة: رفوف زي فئات المزود، وفلاتر النوع والسن والمنصة",
+      "صفحة المباريات الجديدة بالإحصائيات وQR لـ FotMob، والدوريات على الكرة الأرضية",
+      "صفحة العمل: الصورة من غير ظل، صورة 3 ثواني وفيديو 10 ثواني، والأجزاء في سطر واحد",
+      "عرض المزيد باللوجو والمخرج بصورته وأجزاء الفيلم",
+      "مركز التحكم نافذة صغيرة تحت أيقونته، والبروفايلات من صورتك",
+      "شاشة التوقف بعد 5 دقايق (من الإعدادات)",
+      "التحديث بيتحمّل في الخلفية ويظهر لما يجهز",
+      "أيقونات جديدة للقايمة، والشريط بلون الثيم، وأرقام أفضل 10 بشكل جديد"
     ],
     "notes_en": [
-      "Title page like the mockup: image first, then logo and info, rows appear as you scroll",
-      "A page for each platform: movies, series, Top 10 and genres",
-      "Real quality numbers, and switch quality in the player from the same second",
-      "If a version fails, the next one plays automatically",
-      "Back from any section takes you home",
-      "New poster motion and new Top 10 numbers",
-      "Mushahed mark on the rail, menu tinted with your theme",
-      "Smaller update screen, fixed themes page, simple diagnostics QR"
+      "New Movies/Series page: provider shelves plus genre, age and platform filters",
+      "New matches page with stats and a FotMob QR, and leagues on the globe",
+      "Title page: no shadow on the image, 3s images / 10s video, seasons in one row",
+      "More info with logo, director photo and movie parts",
+      "Compact control center under its icon, profiles from your picture",
+      "Screensaver after 5 minutes (in settings)",
+      "Updates download in the background and appear when ready",
+      "New menu icons, theme-colored rail, new Top 10 numbers"
     ],
     "force": false
   },
